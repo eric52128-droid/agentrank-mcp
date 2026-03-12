@@ -1,0 +1,11 @@
+[project]
+name = "agentrank"
+version = "0.1.0"
+description = "AgentRank — Taiwan fastener industry B2B supplier search MCP Server"
+requires-python = ">=3.11"
+dependencies = [
+    "fastmcp>=2.0.0",
+]
+
+[project.scripts]
+agentrank = "src.server:main"
